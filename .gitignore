@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+.expo/
+*.log
+
+# Local image review pages
+client/public/gallery-review.html
+client/public/image-review.html
